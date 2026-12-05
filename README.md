@@ -4,33 +4,6 @@ This repository contains my Python projects completed as part of the **Codveda T
 
 I selected and completed two tasks from each level: Basic, Intermediate, and Advanced.
 
-##  Project Structure
-
-Codveda_Python_Internship/
-│
-├── Level_1_Basic/
-│   ├── Task_1_Calculator/
-│   │   └── calculator.py
-│   └── Task_2_Number_Guessing/
-│       └── guessing_game.py
-│
-├── Level_2_Intermediate/
-│   ├── Task_1_ToDo_List/
-│   │   ├── todo.py
-│   │   └── tasks.json
-│   └── Task_3_API_Integration/
-│       ├── main.py
-│       └── requirements.txt
-│
-├── Level_3_Advanced/
-│   ├── Task_2_Encryption/
-│   │   ├── encryption.py
-│   │   └── requirements.txt
-│   └── Task_3_N_Queens/
-│       └── n_queens.py
-│
-├── README.md
-└── .gitignore
 
 
 ## 🟢 Level 1 – Basic Tasks
